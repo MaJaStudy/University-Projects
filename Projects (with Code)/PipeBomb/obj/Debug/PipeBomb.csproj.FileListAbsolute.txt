@@ -1,0 +1,20 @@
+F:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\PipeBomb.csproj.AssemblyReference.cache
+F:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\PipeBomb.Form1.resources
+F:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\PipeBomb.Properties.Resources.resources
+F:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\PipeBomb.csproj.GenerateResource.cache
+F:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\PipeBomb.csproj.CoreCompileInputs.cache
+D:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\PipeBomb.csproj.AssemblyReference.cache
+D:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\PipeBomb.Form1.resources
+D:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\PipeBomb.Properties.Resources.resources
+D:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\PipeBomb.csproj.GenerateResource.cache
+D:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\PipeBomb.csproj.CoreCompileInputs.cache
+D:\5сем\Порг\Пхмо\PipeBomb\bin\Debug\Курицы и Лисы.exe.config
+D:\5сем\Порг\Пхмо\PipeBomb\bin\Debug\Курицы и Лисы.exe
+D:\5сем\Порг\Пхмо\PipeBomb\bin\Debug\Курицы и Лисы.pdb
+D:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\Курицы и Лисы.exe
+D:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\Курицы и Лисы.pdb
+F:\5сем\Порг\Пхмо\PipeBomb\bin\Debug\Курицы и Лисы.exe.config
+F:\5сем\Порг\Пхмо\PipeBomb\bin\Debug\Курицы и Лисы.exe
+F:\5сем\Порг\Пхмо\PipeBomb\bin\Debug\Курицы и Лисы.pdb
+F:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\Курицы и Лисы.exe
+F:\5сем\Порг\Пхмо\PipeBomb\obj\Debug\Курицы и Лисы.pdb

@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\5\u0441\u0435\u043C\\\u041F\u043E\u0440\u0433\\\u041F\u0445\u043C\u043E\\PipeBomb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31578964-E103-4B51-AD83-8144B71D892B}|PipeBomb.csproj|f:\\5\u0441\u0435\u043C\\\u043F\u043E\u0440\u0433\\\u043F\u0445\u043C\u043E\\pipebomb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31578964-E103-4B51-AD83-8144B71D892B}|PipeBomb.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31578964-E103-4B51-AD83-8144B71D892B}|PipeBomb.csproj|F:\\5\u0441\u0435\u043C\\\u041F\u043E\u0440\u0433\\\u041F\u0445\u043C\u043E\\PipeBomb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31578964-E103-4B51-AD83-8144B71D892B}|PipeBomb.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31578964-E103-4B51-AD83-8144B71D892B}|PipeBomb.csproj|F:\\5\u0441\u0435\u043C\\\u041F\u043E\u0440\u0433\\\u041F\u0445\u043C\u043E\\PipeBomb\\logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31578964-E103-4B51-AD83-8144B71D892B}|PipeBomb.csproj|solutionrelative:logic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "logic.cs",
+              "DocumentMoniker": "F:\\5\u0441\u0435\u043C\\\u041F\u043E\u0440\u0433\\\u041F\u0445\u043C\u043E\\PipeBomb\\logic.cs",
+              "RelativeDocumentMoniker": "logic.cs",
+              "ToolTip": "F:\\5\u0441\u0435\u043C\\\u041F\u043E\u0440\u0433\\\u041F\u0445\u043C\u043E\\PipeBomb\\logic.cs",
+              "RelativeToolTip": "logic.cs",
+              "ViewState": "AgIAAIMBAAAAAAAAAAAIwJkBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:40:43.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "F:\\5\u0441\u0435\u043C\\\u041F\u043E\u0440\u0433\\\u041F\u0445\u043C\u043E\\PipeBomb\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "F:\\5\u0441\u0435\u043C\\\u041F\u043E\u0440\u0433\\\u041F\u0445\u043C\u043E\\PipeBomb\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAuwMcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:39:04.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "F:\\5\u0441\u0435\u043C\\\u041F\u043E\u0440\u0433\\\u041F\u0445\u043C\u043E\\PipeBomb\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "F:\\5\u0441\u0435\u043C\\\u041F\u043E\u0440\u0433\\\u041F\u0445\u043C\u043E\\PipeBomb\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T07:38:34.669Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
